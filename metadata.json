@@ -1,0 +1,6 @@
+{
+  "name": "حرفچی",
+  "description": "بازی جذاب و رنگارنگ کلمه‌سازی فارسی با بیش از ۳۲۰ مرحله، سفر در شهرهای ایران، مأموریت‌های روزانه و اجرای کاملاً آفلاین",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

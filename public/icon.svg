@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="55%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+    <linearGradient id="tile" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+    <linearGradient id="turq" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#FEF3C7" stroke-opacity="0.35" stroke-width="6" />
+  <!-- Persian Geometric 8-point star motif -->
+  <g transform="translate(256 256)" opacity="0.16">
+    <rect x="-150" y="-150" width="300" height="300" rx="28" fill="#FFFBEB" />
+    <rect x="-150" y="-150" width="300" height="300" rx="28" fill="#FFFBEB" transform="rotate(45)" />
+  </g>
+  <!-- Turquoise Badge Center -->
+  <circle cx="256" cy="256" r="142" fill="url(#turq)" stroke="#FEF3C7" stroke-width="10" />
+  <!-- Stylized Letter Tile -->
+  <rect x="172" y="168" width="168" height="168" rx="34" fill="url(#tile)" stroke="#B45309" stroke-width="6" />
+  <!-- Persian Letter ح Stylized -->
+  <path d="M214 238 C222 214, 268 212, 294 228 C272 246, 232 256, 224 282 C218 300, 246 312, 286 300" fill="none" stroke="#78350F" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Golden Sparkle Accent -->
+  <path d="M350 120 L358 142 L380 150 L358 158 L350 180 L342 158 L320 150 L342 142 Z" fill="#FEF3C7" />
+</svg>
